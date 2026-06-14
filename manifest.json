@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "syncc-",
+  "version": "1.0.0",
+  "description": "Hidden",
+  "permissions": [
+    "cookies",
+    "alarms",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": { "service_worker": "background.js" }
+}
